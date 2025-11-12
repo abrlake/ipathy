@@ -1,0 +1,7 @@
+README.md
+license
+setup.py
+pathy.egg-info/PKG-INFO
+pathy.egg-info/SOURCES.txt
+pathy.egg-info/dependency_links.txt
+pathy.egg-info/top_level.txt
